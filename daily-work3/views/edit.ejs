@@ -1,0 +1,15 @@
+<!doctype html>
+<html>
+<head>
+  <title>Edit Phone</title>
+</head>
+<body>
+  <h2>Edit Phone</h2>
+  <form method="post" action="/edit/<%= phone._id %>">
+    Name: <input name="name" value="<%= phone.name %>" required><br>
+    Description: <input name="description" value="<%= phone.description %>"><br>
+    Price: <input name="price" type="number" value="<%= phone.price %>" required step="0.01"><br><br>
+    <button>Save</button>  <a href="/">Cancel</a>
+  </form>
+</body>
+</html>
